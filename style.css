@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+}
+
+.figma {
+    height: 100vh;
+    width: 64%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.row {
+    display: flex;
+    flex-direction: row;
+    margin-left: 350px;
+    gap: 40px;
+    margin-top: 10px;
+}
+
+.container .title {
+    font-family: "DM Sans", sans-serif;
+    font-weight: 700;
+    font-size: 42px;
+    letter-spacing: -0.4px;
+    color: rgba(30, 14, 98, 1);
+    margin-left: 350px;
+}
+
+.container {
+    max-width: 1140px;
+    margin-inline: auto;
+    padding-inline: 12px;
+}
+
+.col-7 .description {
+    font-family: "Inconsolata", monospace;
+    font-weight: 400;
+    font-size: 16px;
+    letter-spacing: 0px;
+    color: rgba(30, 14, 98, 1);
+    background-color: rgba(235, 234, 237, 1);
+    top: 173px;
+    left: 214px;
+    border-radius: 10px;
+    padding-top: 30px;
+    padding-left: 30px;
+    padding-bottom: 40px;
+}
+
+.col-5 .text {
+    font-family: "DM Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 0px;
+    color: rgba(21, 20, 57, 0.4);
+    width: 196px;
+    height: 104px;
+}
+
+.col-7 .btn {
+    font-family: "DM Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 0px;
+    color: rgba(30, 14, 98, 1);
+    border: 2px solid rgba(235, 234, 237, 1);
+    border-radius: 100px;
+    width: 50px;
+    height: 40;
+    opacity: 1;
+    background-color: white;
+    margin-left: 710px;
+    border-radius: 100px;
+}
+.col-7{
+    margin: auto;
+}
+.col-5{
+    width: 100%;
+}
